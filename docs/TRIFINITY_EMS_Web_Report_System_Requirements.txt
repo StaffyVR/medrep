@@ -1,0 +1,48 @@
+TRIFINITY EMS – Web-Based Medical
+Report System Requirements
+For: Trifinity Emergency Medical Services
+Purpose of the System
+• Quickly enter temporary scene notes.
+• Later complete a full medical report.
+• Upload images.
+• Lock reports once fully submitted.
+• Allow Command to search, review, and audit reports.
+• Improve organization before city launch.
+Core System Structure
+• Create Report
+• View / Search Reports
+Report Structure (Minimum Required Fields)
+• Patient Name (Required)
+• Type of Incident
+• Cause of Injuries
+• Injuries Sustained
+• Treatment Provided
+• Transported? (Yes/No)
+• Hospital Outcome
+• Witnesses
+• EMS Staff Involved
+• PD Staff Involved
+• Time & Date of Scene
+• Amount Due
+• Image Upload (injury / scene photos)
+• Notes Section (free text)
+Submission System
+• Temporary Submit – Saves report and allows editing later.
+• Final Submit – Locks report permanently and prevents edits.
+• Only higher-ups can unlock a finalized report if necessary.
+Search & Filter Requirements
+• Search by Patient Name
+• Search by EMS Staff Name
+• Search by Date
+• Search by Incident Type
+• Search by Status (Temporary / Final)
+• Sorting filter (Newest / Oldest)
+• Tagging system (GSW, MVA, Fall, Surgery, etc.)
+Permissions / Rank Control
+• Basic EMS: Create reports, edit their own temporary reports, final submit.
+• Command: View all reports, search all reports, unlock reports if needed, audit activity.
+Image System Requirements
+• Ability to upload images.
+• Images attach directly to report.
+• Images visible in final view.
+• No external links required (stored in system).

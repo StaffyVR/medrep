@@ -1,0 +1,44 @@
+{
+  "name": "medrep",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.cjs",
+    "dev": "concurrently \"vite\" \"node server/index.cjs\" --names \"client,server\" --prefix-colors \"cyan,magenta\"",
+    "medrep": "node scripts/start-medrep.js",
+    "medrep-internal": "node scripts/start-medrep.js -internal",
+    "medrep-external": "node scripts/start-medrep.js -external",
+    "medrep-aws": "node scripts/start-medrep.js -host",
+    "stop": "node scripts/stop-medrep.js",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "framer-motion": "^12.34.2",
+    "fs-extra": "^11.3.3",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^0.575.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.13.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "vite": "^7.3.1"
+  }
+}

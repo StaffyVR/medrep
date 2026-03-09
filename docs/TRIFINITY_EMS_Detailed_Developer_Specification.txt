@@ -1,0 +1,67 @@
+TRIFINITY EMS – Detailed Developer
+Specification
+Prepared For: James
+Project Goal
+• Build a secure, web-based medical reporting system for EMS.
+• Allow fast temporary scene documentation.
+• Allow later completion of full medical reports.
+• Support image uploads.
+• Support search and filtering.
+• Implement rank-based permissions.
+• Lock finalized reports from editing.
+System Structure
+• Authentication required (role-based access: EMS / Command).
+• Users can edit only their own temporary reports.
+• Command can view and manage all reports.
+• Dashboard must include: Create Report and View/Search Reports.
+Create Report – Required Fields
+• Patient Name (Required)
+• Type of Incident
+• Cause of Injuries
+• Injuries Sustained
+• Treatment Provided
+• Transported? (Yes/No toggle)
+• Hospital Outcome
+• Time & Date of Scene (Required)
+• Amount Due
+• Witnesses
+• EMS Staff Involved (auto-fill logged-in user preferred)
+• PD Staff Involved
+• Notes (large text editor)
+Image Upload System
+• Upload multiple images per report.
+• Images stored locally on server.
+• Images attached directly to report.
+• Images viewable in final report view.
+• Images editable/deletable before final submission only.
+Submission Logic
+• Temporary Submit: Saves report, editable later, status marked TEMP.
+• Final Submit: Locks report permanently, status marked FINAL.
+• Final reports cannot be edited unless unlocked by Command.
+Search & Filter Requirements
+• Search by Patient Name.
+• Search by EMS Staff Name.
+• Search by Date (range filter).
+• Search by Incident Type.
+• Search by Status (TEMP / FINAL).
+• Sorting options: Newest First / Oldest First.
+• Tagging system (GSW, MVA, Fall, Surgery, Burn, etc.).
+Permissions
+• Basic EMS: Create reports, edit own TEMP reports, final submit, view own reports.
+• Command: View all reports, search all reports, unlock FINAL reports if necessary,
+audit activity.
+Database Requirements
+• Store report ID, patient info, injury details, treatment, staff involved, timestamps,
+status, tags, and image paths.
+• Store created_at, updated_at, finalized_at timestamps.
+• Status field must differentiate TEMP and FINAL.
+Security Requirements
+• Login required.
+• Users cannot edit others’ reports.
+• Role-based access enforcement.
+• No public access without authentication.
+Performance Expectations
+• Lightweight and efficient.
+• Must not impact FiveM server performance if hosted on same machine.
+• Images compressed automatically if possible.
+• Fast search queries.
